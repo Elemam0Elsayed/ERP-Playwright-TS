@@ -1,0 +1,22 @@
+{
+  "validData": {
+  
+    "ItemName": "laptop",
+    "ItemPurchasePrice": 10000,
+    "ItemSelsePrice": 15000,
+    "ItemQuantity": 10,
+    "ItemMinStock": 5,
+    "ItemCategory": "مواد بناء",  
+    "ItemUnit": "قطعة"
+  },
+   "invalidData": {
+    "ItemCode":"9999999",
+    "ItemName": "l",
+    "ItemPurchasePriceMax": 9999999999,
+    "ItemSelsePriceMax": 9999999999,
+    "ItemQuantityMax": 99999999,
+    "ItemMinStockMax": 99999999,
+    "ItemNameSpace": "   ",
+    "ItemNameEmpty": ""
+  }
+}
